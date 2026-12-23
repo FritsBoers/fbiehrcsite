@@ -208,7 +208,7 @@
           const totalLocs = filtered.length;
           countEl.textContent = `${totalPins} pin${totalPins !== 1 ? 's' : ''} from ${totalLocs} location${totalLocs !== 1 ? 's' : ''} + ${extraPins.length} other`;
           board.innerHTML = allPins.map(({ loc, pinImg, index }) => `
-            <div class="pin-item">
+            <div class="pin-item" data-pin-label="${App.escapeHtml(loc.id)}-${index + 1}">
               <img src="${pinImg}" alt="${App.escapeHtml(loc.city)} Pin ${index + 1}" data-lightbox
                    loading="lazy" decoding="async"
                    onerror="this.src='${App.placeholderImg(loc.city, 140, 140)}'">
@@ -237,7 +237,7 @@
         } else {
           countEl.textContent = `${allPins.length} pin${allPins.length !== 1 ? 's' : ''} from ${filtered.length} location${filtered.length !== 1 ? 's' : ''}`;
           board.innerHTML = allPins.map(({ loc, pinImg, index }) => `
-            <div class="pin-item">
+            <div class="pin-item" data-pin-label="${App.escapeHtml(loc.id)}-${index + 1}">
               <img src="${pinImg}" alt="${App.escapeHtml(loc.city)} Pin ${index + 1}" data-lightbox
                    loading="lazy" decoding="async"
                    onerror="this.src='${App.placeholderImg(loc.city, 140, 140)}'">

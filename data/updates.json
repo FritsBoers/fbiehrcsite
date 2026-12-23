@@ -1,5 +1,12 @@
 [
-   {
+  {
+    "date": "2026-12-23",
+    "icon": "📌",
+    "text": "My colleague bought me a pin from Hard Rock Cafe San Francisco. I happily added it to my pin collection.",
+    "linkUrl": "pins.html?collection=visited&highlight=san-francisco-cafe-us-2",
+    "linkLabel": "View pin"
+  },
+  {
     "date": "2026-10-07",
     "icon": "📌",
     "text": "My niece went on a trip to Malta and brought me a pin from the recently opened Hard Rock Hotel Malta! So kind of her.",
