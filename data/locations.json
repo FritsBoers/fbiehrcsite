@@ -2408,7 +2408,8 @@
         "status":  "visited",
         "isClosed":  false,
         "pins":  [
-                     "images/locations/san-francisco-cafe-us/pins/1.jpg"
+                     "images/locations/san-francisco-cafe-us/pins/1.jpg",
+                     "images/locations/san-francisco-cafe-us/pins/2.jpg"
                  ],
         "tshirts":  [
                         "images/locations/san-francisco-cafe-us/tshirts/1.jpg"
@@ -2416,7 +2417,7 @@
         "photos":  [
 
                    ],
-        "notes":  "Test text",
+        "notes":  "",
         "favorite":  false,
         "plannedDate":  null
     },
