@@ -54,8 +54,9 @@ const App = {
     return data.filter(loc => loc.status === 'visited');
   },
 
+  // Includes revisits: visited locations that have a plannedDate
   getPlanned(data) {
-    return data.filter(loc => loc.status === 'planned');
+    return data.filter(loc => loc.status === 'planned' || (loc.status === 'visited' && loc.plannedDate));
   },
 
   getCafes(data) {

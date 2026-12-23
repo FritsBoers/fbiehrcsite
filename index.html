@@ -204,7 +204,7 @@
 
         upcomingEl.innerHTML = planned.map(loc => `
           <div class="trip-card">
-            <h3>${App.escapeHtml(loc.name)}</h3>
+            <h3>${App.escapeHtml(loc.name)}${loc.status === 'visited' ? ' <span class="badge badge-visits">Revisit</span>' : ''}</h3>
             <div class="trip-location">${App.escapeHtml(loc.city)}, ${App.escapeHtml(loc.country)} · ${App.escapeHtml(loc.continent)}</div>
             <div class="trip-date">📅 ${App.formatDate(loc.plannedDate)}</div>
             <div class="trip-countdown">${getCountdown(loc.plannedDate)}</div>

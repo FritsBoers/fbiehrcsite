@@ -942,8 +942,8 @@
         "city":  "Hollywood",
         "country":  "United States",
         "continent":  "North America",
-        "lat":  34.098,
-        "lng":  -118.3295,
+        "lat":  26.051,
+        "lng":  -80.211,
         "visitDate":  "2022-08",
         "status":  "visited",
         "isClosed":  false,
@@ -968,8 +968,8 @@
         "city":  "Hollywood",
         "country":  "United States",
         "continent":  "North America",
-        "lat":  34.098,
-        "lng":  -118.3295,
+        "lat":  26.051,
+        "lng":  -80.211,
         "visitDate":  "2022-08",
         "status":  "visited",
         "isClosed":  false,
@@ -990,6 +990,31 @@
         "notes":  "",
         "favorite":  false,
         "plannedDate":  null
+    },
+    {
+        "id":  "hollywood-blvd-cafe-us",
+        "name":  "Hard Rock Cafe Hollywood Blvd",
+        "type":  "cafe",
+        "city":  "Hollywood",
+        "country":  "United States",
+        "continent":  "North America",
+        "lat":  34.1016,
+        "lng":  -118.3387,
+        "visitDate":  null,
+        "plannedDate":  "2027-08",
+        "status":  "planned",
+        "isClosed":  false,
+        "pins":  [
+
+                 ],
+        "tshirts":  [
+
+                    ],
+        "photos":  [
+
+                   ],
+        "notes":  "",
+        "favorite":  false
     },
     {
         "id":  "hong-kong-cafe-hk",
@@ -1323,7 +1348,7 @@
                    ],
         "notes":  "",
         "favorite":  false,
-        "plannedDate":  null
+        "plannedDate":  "2027-08"
     },
     {
         "id":  "lima-cafe-pe",
@@ -2419,7 +2444,7 @@
                    ],
         "notes":  "",
         "favorite":  false,
-        "plannedDate":  null
+        "plannedDate":  "2027-08"
     },
     {
         "id":  "san-jose-cafe-cr",
