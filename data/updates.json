@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-23",
+    "icon": "✈️",
+    "text": "Next trip is planned! In August 2027 we're heading to the US West Coast. I'll finally visit Hard Rock Cafe Hollywood on Hollywood Blvd, and revisit San Francisco and Las Vegas, where my collection started back in 1995.",
+    "linkUrl": "trips.html",
+    "linkLabel": "View planned visits"
+  },
+  {
+    "date": "2026-12-23",
     "icon": "📌",
     "text": "My colleague bought me a pin from Hard Rock Cafe San Francisco. I happily added it to my pin collection.",
     "linkUrl": "pins.html?collection=visited&highlight=san-francisco-cafe-us-2",
